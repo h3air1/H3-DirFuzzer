@@ -9,7 +9,7 @@
 
 ### Как запустить
 1. Склонируйте репозиторий:
-   `git clone https://github.com/Ilhom-png96/H3-DirFuzzer.git`
+   `git clonehttps://github.com/h3air1/H3-DirFuzzer.git`
 2. Запустите сканер:
    `python scanner.py -u http://target-site.com -w wordlist.txt`
 
